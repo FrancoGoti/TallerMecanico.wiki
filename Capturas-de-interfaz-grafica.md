@@ -7,8 +7,6 @@ A continuación, se dispone una serie de capturas que permiten visualizar, en su
 ***
 ![image3](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/20056d5c-f1c5-47fb-a4a7-8e863a45419a)
 ***
-![image4](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/b8f8c512-7fb5-42ee-ac31-c4667aa44234)
-***
 ![image5](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/fe18ec96-9f83-47a0-a68b-2e9983c22a3e)
 ***
 ![image6](https://github.com/AnilAgustin/TpTallerMecanico/assets/73187299/cbc02e36-8412-4eac-97a5-c3a928b40a31)
