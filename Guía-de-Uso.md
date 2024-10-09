@@ -36,6 +36,8 @@ Modificadas las líneas, para ejecutar el código se debe dirigir a la carpeta *
 
 ![Captura de pantalla 2023-12-14 153958](https://github.com/AnilAgustin/TpTallerMecanico/assets/142526914/287afa84-893b-4bc4-afc6-703998d04092)
 
+Finalizada la primer ejecución es importante modificar la línea 6 del archivo **_application.properties_**. Se debe quitar la opción **_create_** por la opción **_update_** , de esta manera al ejecutar el código solo se actualizará la base de datos y no se borrarán los registros. 
+
 ***
 ### Trabajo con imágenes
 
