@@ -1,4 +1,4 @@
-A continuación, se dispone una serie de capturas que permiten visualizar, en su totalidad, de la interfaz grafica del proyecto de aplicación. Se adjunta cada pestaña o sección de la aplicación que se expone en este proyecto.
+A continuación, se dispone una serie de capturas que permiten visualizar, en gran medida, la interfaz grafica del proyecto de aplicación. 
 
 ***
 ![image](https://github.com/user-attachments/assets/d1df1fd2-ec4b-4fa3-ae26-154f6b755535)
